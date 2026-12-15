@@ -132,17 +132,14 @@ body {
   font-size: 0.98rem;
 }
 
-/* Changes color of 'question mark' help icon to be minimally compliant with WCAG standards */
-div.dachoicehelp,
-div.dachoicehelp a,
-div.dachoicehelp a i,
-div.dachoicehelp a svg {
+/* Apply the same color to field-help and answer-choice question marks. */
+a[data-bs-toggle="popover"] :is(
+  .fa-question-circle,
+  .fa-circle-question,
+  svg[data-icon="question-circle"],
+  svg[data-icon="circle-question"]
+) {
   color: #60A14A !important;
-}
-
-/* Enforces WCAG-compliant color from the rule above whenever the Font Awesome library (used by Docassemble) 
-uses an SVG image to display the 'question mark' help icon */
-div.dachoicehelp a svg {
   fill: currentColor !important;
 }
 
