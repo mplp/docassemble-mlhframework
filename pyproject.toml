@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "docassemble.mlhframework"
-version = "1.0.27"
+version = "1.0.28"
 description = "A docassemble extension."
 readme = "README.md"
 authors = [
@@ -14,7 +14,7 @@ authors = [
 ]
 dependencies = [
     "docassemble.ALToolbox @ git+https://github.com/SuffolkLITLab/docassemble-ALToolbox.git@main",
-    "docassemble.GithubFeedbackForm @ git+https://github.com/SuffolkLITLab/docassemble-GithubFeedbackForm.git@main",
+    "docassemble.GithubFeedbackForm @ git+https://github.com/SuffolkLitLab/docassemble-GithubFeedbackForm.git@main",
 ]
 license = "MIT"
 license-files = [

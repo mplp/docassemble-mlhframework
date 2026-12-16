@@ -132,7 +132,8 @@ body {
   font-size: 0.98rem;
 }
 
-/* Apply the same color to field-help and answer-choice question marks. */
+/* Apply the same darker color to field-help and answer-choice "question mark" help icons 
+   to be minimally compliant with WCAG standards */
 a[data-bs-toggle="popover"] :is(
   .fa-question-circle,
   .fa-circle-question,
