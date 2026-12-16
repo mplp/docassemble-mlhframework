@@ -238,7 +238,8 @@ subquestion: |
   % endif
 continue button field: MLH_intro_landing
 ---
-id: terms of use       # for now this is separate, but could incorporate in another intro page
+need: terms_privacy_validation_message
+id: terms of use
 question: |
   Terms of Use and Privacy Policy
 fields:
@@ -254,7 +255,12 @@ fields:
 continue button field: MLH_agree_terms
 validation code: |
   if not acknowledged_information_use:
-    validation_error("You must accept the Terms of Use and Privacy Policy to continue.", field="acknowledged_information_use")
+    validation_error(terms_privacy_validation_message, field="acknowledged_information_use")
+---
+id: terms_privacy_validation_message
+variable name: terms_privacy_validation_message
+data: |
+  You must accept the Terms of Use and Privacy Policy to continue.
 ---
 if: user_logged_in()
 id: MLH intro saving answers logged in

@@ -14,7 +14,7 @@ authors = [
 ]
 dependencies = [
     "docassemble.ALToolbox @ git+https://github.com/SuffolkLITLab/docassemble-ALToolbox.git@main",
-    "docassemble.GithubFeedbackForm @ git+https://github.com/SuffolkLITLab/docassemble-GithubFeedbackForm.git@main",
+    "docassemble.GithubFeedbackForm @ git+https://github.com/SuffolkLitLab/docassemble-GithubFeedbackForm.git@main",
 ]
 license = "MIT"
 license-files = [
